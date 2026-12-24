@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF4D8D&center=true&vCenter=true&width=680&lines=SDE+%7C+I+build+%7C+I+solve;2nd+Year+CSE+%40+Rajalakshmi+Institute+of+Technology;Building+web+%26+desktop+apps+and+AI+tools;Open+to+projects+and+collaboration" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF4D8D&center=true&vCenter=true&width=680&lines=SDE+%7C+I+build+%7C+I+solve;3rd+Year+CSE+%40+Rajalakshmi+Institute+of+Technology;Building+web+%26+desktop+apps+and+AI+tools;Open+to+projects+and+collaboration" alt="Typing intro"/>
   </a>
 </div>
 
@@ -23,7 +23,7 @@
 I’m a computer science student who explores technology by building things. I focus on **software development, AI tools, competitive programming and machine learning**.
 
 - 🔭 Currently building **Ledger Equity** — transparent micro-donations for education on blockchain
-- 🎓 2nd year CSE at **Rajalakshmi Institute of Technology**, Chennai
+- 🎓 3rd year CSE at **Rajalakshmi Institute of Technology**, Chennai
 - 🧠 Exploring **AI tools, systems and machine learning**
 - ⚡ I enjoy **competitive programming** and turning ideas into working apps
 - 📫 Reach me at **karnesh1919@gmail.com** or **+91 89256 36654**
